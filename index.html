@@ -31,9 +31,20 @@
         <span class="wordmark-mark">AK</span>
         <span>Amitesh Kumar</span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#beyond-work">Beyond work</a>
       </nav>
@@ -45,7 +56,6 @@
     <main id="main">
       <section class="hero section-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Business · Operations · Growth</p>
           <h1 id="hero-title">I make the messy middle <span>make sense.</span></h1>
           <p class="hero-intro">
             I turn early-stage ideas into thoughtful, repeatable execution — bringing
@@ -72,7 +82,6 @@
         <div class="hero-art">
           <div class="hero-name" aria-hidden="true">
             <span>AMITESH</span>
-            <span>KUMAR</span>
           </div>
           <img
             class="hero-portrait"
@@ -137,134 +146,94 @@
           <div class="section-heading section-heading-row">
             <div>
               <p class="eyebrow">02 / In the field</p>
-              <h2 id="experience-title">Work that <span>moves things forward.</span></h2>
+              <h2 id="experience-title">A path built <span>across teams.</span></h2>
             </div>
-            <p class="heading-aside">Different teams, different scales.<br>Always close to the work.</p>
+            <p class="heading-aside">Select a marker to explore each role.<br>Eight chapters, one operating mindset.</p>
           </div>
 
-          <div class="experience-grid">
-            <article class="experience-card feature-card">
-              <div class="card-topline">
-                <span class="card-kicker">Founder’s office · Ghaziabad</span>
-                <span class="card-date">FEB — APR 2026</span>
-              </div>
-              <h3>Thynaa Healthy Naturally</h3>
-              <p class="role-label">Strategic execution &amp; operations</p>
-              <p>
-                Helped take a consumer product from launch plan to daily execution: owned
-                pickup operations for 300+ products a day and supported customer acquisition,
-                onboarding, and care.
-              </p>
-              <ul class="card-outcomes">
-                <li>Turned 500+ insights from 10+ workshops into actionable customer profiles.</li>
-                <li>Converted ~15% of 100+ trial-kit recipients into subscribers through WhatsApp follow-ups.</li>
-              </ul>
-              <span class="card-number" aria-hidden="true">01</span>
-            </article>
+          <div class="experience-explorer">
+            <div class="experience-map">
+              <svg class="dna-helix" viewBox="0 0 1000 180" preserveAspectRatio="none" aria-hidden="true">
+                <path class="dna-strand dna-strand-one" d="M0 32 C125 32 125 148 250 148 S375 32 500 32 S625 148 750 148 S875 32 1000 32"></path>
+                <path class="dna-strand dna-strand-two" d="M0 148 C125 148 125 32 250 32 S375 148 500 148 S625 32 750 32 S875 148 1000 148"></path>
+                <path class="dna-rung" d="M62 52 L62 128 M187 92 L187 88 M312 128 L312 52 M437 88 L437 92 M562 52 L562 128 M687 92 L687 88 M812 128 L812 52 M937 88 L937 92"></path>
+              </svg>
+              <ol class="experience-timeline" aria-label="Select a work experience">
+                <li><button class="experience-marker" type="button" data-experience="shivam" aria-controls="role-shivam" aria-pressed="true"><span class="marker-number">01</span><span class="marker-year">2020–Present</span><span class="marker-org">Shivam</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="be-quirky" aria-controls="role-be-quirky" aria-pressed="false"><span class="marker-number">02</span><span class="marker-year">2026</span><span class="marker-org">Be-Quirky</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="thynaa-founder" aria-controls="role-thynaa-founder" aria-pressed="false"><span class="marker-number">03</span><span class="marker-year">2026</span><span class="marker-org">Thynaa</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="thynaa-community" aria-controls="role-thynaa-community" aria-pressed="false"><span class="marker-number">04</span><span class="marker-year">2025–26</span><span class="marker-org">Thynaa</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="iskcon" aria-controls="role-iskcon" aria-pressed="false"><span class="marker-number">05</span><span class="marker-year">2025</span><span class="marker-org">ISKCON</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="trainity" aria-controls="role-trainity" aria-pressed="false"><span class="marker-number">06</span><span class="marker-year">2024</span><span class="marker-org">Trainity</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="google-search" aria-controls="role-google-search" aria-pressed="false"><span class="marker-number">07</span><span class="marker-year">2023–24</span><span class="marker-org">Google</span></button></li>
+                <li><button class="experience-marker" type="button" data-experience="scaler" aria-controls="role-scaler" aria-pressed="false"><span class="marker-number">08</span><span class="marker-year">2022–24</span><span class="marker-org">Scaler</span></button></li>
+              </ol>
+            </div>
+            <div class="experience-controls" aria-label="Experience navigation">
+              <button class="timeline-arrow" type="button" data-experience-step="-1" aria-label="Previous experience">← Previous</button>
+              <p class="timeline-position" aria-live="polite"><span data-experience-current>02</span><span aria-hidden="true"> / </span><span>08</span></p>
+              <button class="timeline-arrow" type="button" data-experience-step="1" aria-label="Next experience">Next →</button>
+            </div>
 
-            <article class="experience-card family-card">
-              <div class="card-topline">
-                <span class="card-kicker">Family business</span>
-                <span class="card-date">2020 — NOW</span>
-              </div>
-              <h3>Shivam Handloom</h3>
-              <p class="role-label">Business operations, sales &amp; supply chain</p>
-              <p>
-                Built operating muscle in a wholesale business — forecasting demand across
-                600+ SKUs and using sales patterns to guide inventory, expansion, and retailer
-                relationships.
-              </p>
-              <ul class="card-outcomes">
-                <li>Contributed to ~25% revenue growth (~₹24–30L) through expansion and analytics.</li>
-                <li>Reduced retailer payment cycles from 45–60 days to 21–35 days.</li>
-                <li>Expanded into 250 sq. ft. and added 50+ SKUs, generating ~₹4L in extra sales.</li>
-              </ul>
-              <span class="card-number" aria-hidden="true">02</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Community &amp; growth</span>
-                <span class="card-date">JUN 2025 — JAN 2026</span>
-              </div>
-              <h3>Thynaa</h3>
-              <p class="role-label">Community manager intern</p>
-              <p>
-                Managed a 2,000+ member community, ran 10+ events, and engaged 600+ prospects.
-                Community-led work improved cross-sell conversion by ~15%.
-              </p>
-              <span class="card-number" aria-hidden="true">03</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Hospitality operations</span>
-                <span class="card-date">JAN — FEB 2025</span>
-              </div>
-              <h3>ISKCON Prayagraj</h3>
-              <p class="role-label">Front office lead intern</p>
-              <p>
-                Coordinated operations across 630+ accommodations and a 40+ person team,
-                sustaining near-100% occupancy over two months while reducing complaints
-                from 150+ to around 20.
-              </p>
-              <span class="card-number" aria-hidden="true">04</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Analytics</span>
-                <span class="card-date">MAY — JUN 2024</span>
-              </div>
-              <h3>Trainity</h3>
-              <p class="role-label">Data analytics virtual intern</p>
-              <p>
-                Scored 97% across eight projects, analyzed 20+ datasets using Excel, SQL,
-                Python, and Power BI, and supported eight interactive dashboards.
-              </p>
-              <span class="card-number" aria-hidden="true">05</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Entrepreneurship</span>
-                <span class="card-date">AUG — SEP 2026</span>
-              </div>
-              <h3>Be-Quirky</h3>
-              <p class="role-label">Founding team · dropshipping venture</p>
-              <p>
-                Worked with a founding team of eight to generate 2L+ in revenue, including
-                40K+ in offline sales in a single day.
-              </p>
-              <span class="card-number" aria-hidden="true">06</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Content operations</span>
-                <span class="card-date">DEC 2022 — MAR 2024</span>
-              </div>
-              <h3>Scaler</h3>
-              <p class="role-label">Technical content reviewer &amp; publisher</p>
-              <p>
-                Reviewed and published 400+ learning modules, helping reduce editing and
-                publishing time by ~25%.
-              </p>
-              <span class="card-number" aria-hidden="true">07</span>
-            </article>
-
-            <article class="experience-card">
-              <div class="card-topline">
-                <span class="card-kicker">Search &amp; research</span>
-                <span class="card-date">DEC 2023 — MAR 2024</span>
-              </div>
-              <h3>Google Search Lab</h3>
-              <p class="role-label">Contributor</p>
-              <p>
-                Created 300+ Search Notes and was recognized as the third-fastest contributor.
-              </p>
-              <span class="card-number" aria-hidden="true">08</span>
-            </article>
+            <div class="experience-detail" id="experience-detail">
+              <article class="role-panel" id="role-be-quirky" data-experience-panel="be-quirky" aria-labelledby="role-title-be-quirky">
+                <div class="role-panel-top"><span>Founding team · Dropshipping</span><time>Aug — Sep 2026</time></div>
+                <h3 id="role-title-be-quirky">Be-Quirky</h3>
+                <p class="role-label">Founding team</p>
+                <p>Part of a founding team of eight that generated 2L+ in revenue, including 40K+ in offline sales in one day.</p>
+                <div class="role-skills" aria-label="Relevant skills"><span>0-to-1 / GTM execution</span><span>Customer acquisition &amp; insights</span></div>
+              </article>
+              <article class="role-panel" id="role-thynaa-founder" data-experience-panel="thynaa-founder" aria-labelledby="role-title-thynaa-founder">
+                <div class="role-panel-top"><span>Founder’s office · Ghaziabad</span><time>Feb — Apr 2026</time></div>
+                <h3 id="role-title-thynaa-founder">Thynaa Healthy Naturally</h3>
+                <p class="role-label">Strategic execution &amp; operations</p>
+                <p>Owned 300+ daily product pickup execution and acquisition, onboarding, and support for a 0-to-1 launch.</p>
+                <ul class="card-outcomes"><li>Translated 500+ insights across 10+ workshops into customer profiles.</li><li>Converted ~15% of 100+ trial-kit recipients into subscribers through WhatsApp follow-ups.</li></ul>
+                <div class="role-skills" aria-label="Relevant skills"><span>0-to-1 / GTM execution</span><span>Customer acquisition &amp; insights</span><span>Process optimization</span></div>
+              </article>
+              <article class="role-panel" id="role-thynaa-community" data-experience-panel="thynaa-community" aria-labelledby="role-title-thynaa-community">
+                <div class="role-panel-top"><span>Community &amp; growth</span><time>Jun 2025 — Jan 2026</time></div>
+                <h3 id="role-title-thynaa-community">Thynaa</h3>
+                <p class="role-label">Community manager intern</p>
+                <p>Managed a 2,000+ member community, ran 10+ events, and engaged 600+ prospects. Community-led work improved cross-sell conversion by ~15%.</p>
+                <div class="role-skills" aria-label="Relevant skills"><span>Customer acquisition &amp; insights</span><span>Stakeholder &amp; vendor management</span></div>
+              </article>
+              <article class="role-panel is-selected" id="role-shivam" data-experience-panel="shivam" aria-labelledby="role-title-shivam">
+                <div class="role-panel-top"><span>Family wholesale business · Madhubani</span><time>2020 — Present</time></div>
+                <h3 id="role-title-shivam">Shivam Handloom</h3>
+                <p class="role-label">Business operations, sales forecasting &amp; supply chain</p>
+                <p>Forecast demand across 600+ SKUs and use sales patterns to guide inventory, expansion, and retailer relationships.</p>
+                <ul class="card-outcomes"><li>Contributed to ~25% revenue growth (~₹24–30L).</li><li>Reduced retailer payment cycles from 45–60 days to 21–35 days.</li><li>Expanded into 250 sq. ft. and added 50+ SKUs, generating ~₹4L in extra sales.</li></ul>
+                <div class="role-skills" aria-label="Relevant skills"><span>Demand forecasting</span><span>Stakeholder &amp; vendor management</span><span>Process optimization</span></div>
+              </article>
+              <article class="role-panel" id="role-iskcon" data-experience-panel="iskcon" aria-labelledby="role-title-iskcon">
+                <div class="role-panel-top"><span>Hospitality operations · Prayagraj</span><time>Jan — Feb 2025</time></div>
+                <h3 id="role-title-iskcon">ISKCON Prayagraj</h3>
+                <p class="role-label">Front office lead intern</p>
+                <p>Coordinated operations for 630+ accommodations and a 40+ person team, sustaining near-100% occupancy over two months while reducing complaints from 150+ to around 20.</p>
+                <div class="role-skills" aria-label="Relevant skills"><span>Stakeholder &amp; vendor management</span><span>Process optimization</span></div>
+              </article>
+              <article class="role-panel" id="role-trainity" data-experience-panel="trainity" aria-labelledby="role-title-trainity">
+                <div class="role-panel-top"><span>Data analytics · Virtual</span><time>May — Jun 2024</time></div>
+                <h3 id="role-title-trainity">Trainity</h3>
+                <p class="role-label">Data analytics virtual intern</p>
+                <p>Scored 97% across eight projects, analyzed 20+ datasets, and supported eight interactive dashboards.</p>
+                <div class="role-skills" aria-label="Relevant skills"><span>Excel</span><span>SQL</span><span>Python</span><span>Power BI</span><span>KPI dashboarding</span></div>
+              </article>
+              <article class="role-panel" id="role-google-search" data-experience-panel="google-search" aria-labelledby="role-title-google-search">
+                <div class="role-panel-top"><span>Search &amp; research</span><time>Dec 2023 — Mar 2024</time></div>
+                <h3 id="role-title-google-search">Google Search Lab</h3>
+                <p class="role-label">Contributor</p>
+                <p>Created 300+ Search Notes and was recognized as the third-fastest contributor.</p>
+              </article>
+              <article class="role-panel" id="role-scaler" data-experience-panel="scaler" aria-labelledby="role-title-scaler">
+                <div class="role-panel-top"><span>Content operations</span><time>Dec 2022 — Mar 2024</time></div>
+                <h3 id="role-title-scaler">Scaler</h3>
+                <p class="role-label">Technical content reviewer &amp; publisher</p>
+                <p>Reviewed and published 400+ learning modules, helping reduce editing and publishing time by ~25%.</p>
+                <div class="role-skills" aria-label="Relevant skills"><span>Process optimization</span></div>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -367,34 +336,49 @@
         </div>
       </section>
 
-      <section class="section-shell toolkit-section" aria-labelledby="toolkit-title">
-        <div class="toolkit-intro">
-          <p class="eyebrow">06 / What I bring</p>
-          <h2 id="toolkit-title">A useful mix of <span>business &amp; build.</span></h2>
-          <p class="body-copy">
-            Comfortable moving between the customer conversation, the spreadsheet, and
-            the system that makes the work repeatable.
-          </p>
-        </div>
-        <div class="toolkit-groups">
-          <div class="toolkit-group">
-            <h3>Business &amp; operations</h3>
-            <div class="skill-list">
-              <span>0-to-1 / GTM execution</span>
-              <span>Demand forecasting</span>
-              <span>Customer acquisition &amp; insights</span>
-              <span>Stakeholder &amp; vendor management</span>
-              <span>Process optimization</span>
-            </div>
+      <section class="skills-section section-shell" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading skills-heading">
+          <div>
+            <p class="eyebrow">06 / What I bring</p>
+            <h2 id="skills-title">A useful mix of <span>business &amp; build.</span></h2>
           </div>
-          <div class="toolkit-group">
-            <h3>Data &amp; technology</h3>
-            <div class="skill-list">
-              <span>Excel · SQL · Python</span>
-              <span>Power BI · KPI dashboards</span>
-              <span>Zoho CRM · Canva</span>
-              <span>Rapid prototyping &amp; MVP development</span>
-              <span>AI tool integration &amp; system orchestration</span>
+          <p class="heading-aside">Choose a focus, then explore the skills in that orbit.</p>
+        </div>
+        <div class="skills-explorer">
+          <div class="skills-wheel" role="group" aria-label="Skill categories">
+            <span class="skills-orbit skills-orbit-outer" aria-hidden="true"></span>
+            <span class="skills-orbit skills-orbit-inner" aria-hidden="true"></span>
+            <div class="skills-wheel-center"><span>AMIT</span><strong>15 skills</strong></div>
+            <button class="skill-orbit-choice skill-orbit-business" type="button" data-skill-category="business" aria-pressed="true" aria-controls="skill-details">Business &amp; operations</button>
+            <button class="skill-orbit-choice skill-orbit-data" type="button" data-skill-category="data" aria-pressed="false" aria-controls="skill-details">Data &amp; analytics</button>
+            <button class="skill-orbit-choice skill-orbit-systems" type="button" data-skill-category="systems" aria-pressed="false" aria-controls="skill-details">Systems &amp; tools</button>
+          </div>
+          <div class="skills-details" id="skill-details">
+            <div class="skills-detail-heading">
+              <p class="eyebrow">Selected focus</p>
+              <h3 data-skill-category-title>Business &amp; operations</h3>
+              <p class="selected-skill" aria-live="polite">Selected skill: <strong data-selected-skill>0-to-1 / GTM execution</strong></p>
+            </div>
+            <div class="skill-options" data-skill-options="business" aria-label="Business and operations skills">
+              <button class="skill-choice is-selected" type="button" data-skill-name="0-to-1 / GTM execution" aria-pressed="true">0-to-1 / GTM execution</button>
+              <button class="skill-choice" type="button" data-skill-name="Demand forecasting" aria-pressed="false">Demand forecasting</button>
+              <button class="skill-choice" type="button" data-skill-name="Customer acquisition &amp; insights" aria-pressed="false">Customer acquisition &amp; insights</button>
+              <button class="skill-choice" type="button" data-skill-name="Stakeholder &amp; vendor management" aria-pressed="false">Stakeholder &amp; vendor management</button>
+              <button class="skill-choice" type="button" data-skill-name="Process optimization" aria-pressed="false">Process optimization</button>
+            </div>
+            <div class="skill-options" data-skill-options="data" aria-label="Data and analytics skills" hidden>
+              <button class="skill-choice" type="button" data-skill-name="Excel" aria-pressed="false">Excel</button>
+              <button class="skill-choice" type="button" data-skill-name="SQL" aria-pressed="false">SQL</button>
+              <button class="skill-choice" type="button" data-skill-name="Python" aria-pressed="false">Python</button>
+              <button class="skill-choice" type="button" data-skill-name="Power BI" aria-pressed="false">Power BI</button>
+              <button class="skill-choice" type="button" data-skill-name="KPI dashboarding" aria-pressed="false">KPI dashboarding</button>
+            </div>
+            <div class="skill-options" data-skill-options="systems" aria-label="Systems and tools skills" hidden>
+              <button class="skill-choice" type="button" data-skill-name="Zoho CRM" aria-pressed="false">Zoho CRM</button>
+              <button class="skill-choice" type="button" data-skill-name="Canva" aria-pressed="false">Canva</button>
+              <button class="skill-choice" type="button" data-skill-name="Rapid prototyping &amp; MVP development" aria-pressed="false">Rapid prototyping &amp; MVP development</button>
+              <button class="skill-choice" type="button" data-skill-name="AI tool integration" aria-pressed="false">AI tool integration</button>
+              <button class="skill-choice" type="button" data-skill-name="System orchestration" aria-pressed="false">System orchestration</button>
             </div>
           </div>
         </div>
@@ -426,5 +410,6 @@
       <p>Built with intention in Gurugram, India.</p>
       <a class="back-top" href="#top">Back to top ↑</a>
     </footer>
+    <script src="app.js" defer></script>
   </body>
 </html>

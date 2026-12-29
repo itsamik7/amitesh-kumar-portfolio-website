@@ -333,3 +333,239 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@media (max-width: 850px) {
+  .experience-detail {
+    min-height: 330px;
+  }
+
+  .skills-explorer {
+    grid-template-columns: minmax(270px, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+  }
+
+  .skills-wheel {
+    width: min(100%, 360px);
+  }
+
+  .skill-orbit-choice {
+    max-width: 124px;
+    padding-inline: 10px;
+    font-size: 9px;
+  }
+
+  .skill-orbit-data,
+  .skill-orbit-systems {
+    bottom: 12%;
+  }
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    position: sticky;
+    min-height: 68px;
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    display: flex;
+    order: 4;
+    width: 100%;
+    padding: 9px 0 14px;
+    flex-wrap: wrap;
+    gap: 9px 18px;
+  }
+
+  .has-js .main-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 18px 18px;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    box-shadow: 0 12px 24px rgba(29, 32, 37, 0.08);
+  }
+
+  .has-js .main-nav.is-open {
+    display: flex;
+  }
+
+  .has-js .main-nav a {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+  }
+
+  .has-js .main-nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .has-js .nav-toggle {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    padding: 10px 8px;
+    align-content: center;
+    justify-items: center;
+    gap: 5px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .nav-toggle span {
+    width: 15px;
+    height: 1px;
+    background: var(--ink);
+    transition: transform 180ms ease;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(3px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-3px) rotate(-45deg);
+  }
+
+  .header-contact {
+    margin-left: auto;
+  }
+
+  .hero {
+    gap: 16px;
+  }
+
+  .hero-art {
+    min-height: clamp(320px, 94vw, 390px);
+  }
+
+  .hero-name {
+    inset-block-start: 20%;
+    font-size: clamp(3.2rem, 16vw, 5rem);
+  }
+
+  .experience-section {
+    overflow: hidden;
+  }
+
+  .experience-section .section-shell {
+    width: calc(100% - 36px);
+  }
+
+  .experience-map {
+    margin-inline: -18px;
+    padding-inline: 18px;
+  }
+
+  .experience-map:focus-within {
+    outline: 2px solid transparent;
+  }
+
+  .dna-helix {
+    width: max(100%, 960px);
+  }
+
+  .experience-timeline {
+    min-height: 206px;
+  }
+
+  .experience-marker {
+    width: calc(100% - 7px);
+    min-height: 76px;
+  }
+
+  .marker-org {
+    font-size: 10px;
+  }
+
+  .experience-controls {
+    padding-inline: 0;
+  }
+
+  .experience-detail {
+    min-height: 0;
+    padding: 24px 20px;
+  }
+
+  .role-panel-top {
+    margin-bottom: 22px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .role-panel .card-outcomes li {
+    font-size: 11px;
+  }
+
+  .skills-section {
+    padding-block: 0 80px;
+  }
+
+  .skills-heading {
+    margin-bottom: 30px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .skills-heading .heading-aside {
+    max-width: 340px;
+  }
+
+  .skills-explorer {
+    grid-template-columns: 1fr;
+    gap: 27px;
+  }
+
+  .skills-wheel {
+    width: min(100%, 350px);
+  }
+
+  .skill-orbit-choice {
+    max-width: 124px;
+    min-height: 44px;
+  }
+
+  .skill-orbit-data {
+    right: 0;
+    bottom: 12%;
+  }
+
+  .skill-orbit-systems {
+    bottom: 12%;
+    left: 0;
+  }
+
+  .skills-details {
+    min-height: 0;
+    padding: 24px 20px;
+  }
+
+  .skill-choice {
+    min-height: 42px;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-panel.is-selected {
+    animation: none;
+  }
+
+  [data-reveal] {
+    transition: none;
+  }
+
+  .has-js [data-reveal]:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+  }
+}
