@@ -4,7 +4,7 @@ A responsive, single-page portfolio for Amitesh Kumar, built with semantic HTML 
 
 ## Live site
 
-Once the first GitHub Pages deployment completes, the site is available at:
+The site is available at:
 
 **https://itsamik7.github.io/amitesh-kumar-portfolio-website/**
 
