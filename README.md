@@ -29,3 +29,6 @@ publishes the static site files; no build command is required.
 In the repository’s **Settings → Pages**, the publishing source must be set to
 **GitHub Actions**. The workflow uses the `github-pages` environment and the standard
 Pages deployment actions.
+
+The hero portrait uses optimized transparent WebP files in `assets/`; its
+background was removed locally from the provided photo.
